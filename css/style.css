@@ -1,0 +1,55 @@
+body {
+  font-family: Poppins, poppins;
+  background: #5294f8;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+
+.login-box {
+  width: 315px;
+  margin: 140px auto;
+  padding: 25px;
+  background: rgb(84, 137, 235);
+  text-align: center;
+  border-radius: 8px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.btn {
+  display: block;
+  background: #2c3e50;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+nav {
+  background: #034383;
+  color: rgb(31, 147, 224);
+  padding: 15px;
+}
+
+nav a {
+  display: block;
+  margin: 8px 0;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: rgb(23, 132, 204);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
